@@ -1,6 +1,65 @@
 {
- "updated": "2026-12-01T06:48:33+00:00",
+ "updated": "2026-12-02T04:22:45+00:00",
  "articles": [
+  {
+   "url": "https://www.newyorker.com/culture/annals-of-inquiry/the-monumental-achievement-of-the-stanford-encyclopedia-of-philosophy",
+   "blurb": "The meaning of life in one tome? That’s the goal of The Stanford Encyclopedia of Philosophy",
+   "publication": "The New Yorker",
+   "seen": "2026-12-02T04:22:45+00:00",
+   "fetched": true,
+   "description": "How did a humble website become an authority on the meaning of life?",
+   "paragraphs": [
+    "The Hungarian mathematician Paul Erdős liked to talk about “the Book,” an imaginary volume in which God kept the most beautiful proof of every mathematical theorem. Upon seeing a particularly elegant proof, Erdős was prone to exclaiming, “This one’s from the Book!” When I first discovered the Stanford Encyclopedia of Philosophy, in my junior year of college, I laughed in disbelief: I had found the Book, but for philosophy. Better yet, it existed not in some heavenly library but on the internet, at the winking address “plato.stanford.edu.”",
+    "One of the first entries I read was “Forgiveness.” I had just submitted an earnest paper exploring the conditions under which you can, without surrendering your dignity, forgive someone who has wronged you. After reading the entry, which ran to more than ten thousand words, I felt at once elated and rebuked: I’d just been exposed to perhaps the finest distillation of what humanity had to say about the topic, but it was also clear that my paper didn’t contain an iota of original insight. On the other hand, the S.E.P. contained more than a thousand articles, each one a tightly wrapped parcel of knowledge.",
+    "I scanned the entries and clicked on the page for the “Sorites Paradox.” Suppose you have a heap of sand. Remove one grain of sand, and it’s still a heap. Now keep removing grains—when does it stop being a heap? I printed out the article at my university’s library. The proposed solutions to the paradox were imaginative, sophisticated, and often technical; terms like “supervaluation semantics” or “non-bivalent logic” were thrown around. I was both puzzled and intrigued—perhaps the paradigmatic philosophical attitude.",
+    "Throughout the rest of my college years, as I studied a haphazard mix of humanities and sciences, the encyclopedia was there. It included articles on seemingly every subject, from international relations (“War”) and ethics (“Contractualism”) to evolutionary biology (“Darwinism”) and the theory of computing (“The Church-Turing Thesis”). It offered something for every kind of reader, too: a misery-stricken soul (“Happiness”), a procrastination-battling writer (“Weakness of Will”), a small-“C” conservative (“Edmund Burke”), a budding libertarian (“Robert Nozick’s Political Philosophy”), a misguided libertarian (“Ayn Rand”), a disillusioned political aide (“The Problem of Dirty Hands”), a Bay Area rationalist (“Bayesian Epistemology”), an aggrieved atheist (“The Problem of Evil”), a searching theist (“Hiddenness of God”), a soon-to-be parent (“Children’s Rights”). It was a bazaar of ideas, where self-references abounded. You could look up the definition of “Definitions” and learn the meaning of meaning from “Theories of Meaning.” You could climb every rung of abstraction—from “Nothingness” and “Existence” to “Object” and “Infinity.”",
+    "Reading Wikipedia feels like sliding down a rabbit hole. Parsing an S.E.P. entry is more demanding—but pleasingly so, especially at a time when five-minute YouTube explainers presume to offer understanding. A few years ago, I came across a tweet, posted by someone whose bio identified her as an executive editor of the S.E.P., announcing that “an entry on Korean philosophy” had just been added. I was befuddled on two counts: first, it had never occurred to me that there were editors behind the encyclopedia; and, second, I was clueless about what this Korean philosophy might be, even though I was Korean myself. Feeling chastised, I started reading the entry (“Korean Confucianism”). When I got to the end, I did what I had never done before: I closely read the footer at the bottom of the page. The encyclopedia was copyrighted by the suspiciously named “Metaphysics Research Lab.” I clicked the link. A bare-bones HTML website came up. The Metaphysics Research Lab had a physical address: Cordura Hall 202, Stanford University."
+   ],
+   "v": 2,
+   "image": "https://media.newyorker.com/photos/6b05c733a4f928782bbb6377/16:9/w_1280,c_limit/Newyorker_StanfordSQ_Final2.gif",
+   "title": "The Monumental Achievement of the Stanford Encyclopedia of Philosophy"
+  },
+  {
+   "url": "https://lareviewofbooks.org/article/michel-chaouli-traveling-reading-europe-larb-quarterly-scene/",
+   "blurb": "“By Immanuel Kant’s reckoning, reading about travel so conclusively outshines actual travel that you’d be a fool to leave home”",
+   "publication": "Los Angeles Review of Books",
+   "seen": "2026-12-02T04:22:45+00:00",
+   "fetched": true,
+   "description": "On the history—and pleasures—of traveling and reading.",
+   "paragraphs": [
+    "This essay is a preview of the newest issue of our print journal, the LARB Quarterly, no. 50: Scene, out now. Become a member for more essays, criticism, poetry, fiction, and art—plus the next four issues of the Quarterly in print.",
+    "IT’S JULY, AND I’M in Turin, a tourist. All day, I have roamed the stupendous palaces and churches of this city, and now in the late afternoon heat I’m stretched on the bed of my air-conditioned room, worn out. Reflexively, I pick up a book I happen to have along.",
+    "I have come all the way to Turin to be in Turin, yet I find myself back in Berlin, a city I left only days before. It’s no longer July but November, not this year but 1943, and I am going around town with Marie Vassiltchikov, a poised Russian princess in her twenties who has somehow gotten herself stranded in the Nazi capital. She is a person of uncommon powers of observation and description, and, fortunately for posterity, an obsessive diarist. (Her diaries survived the devastations she records—another stroke of luck—and were published by her brother years later.)",
+    "In late 1943, every night, Allied planes in the hundreds loiter in the sky over Berlin and unload their cargo where they please. Streets are in such ruin that people can’t find their way home when they emerge from their neighborhood shelter. As Vassiltchikov wanders this way and that, structures crumble and delayed bombs go off. Soon firestorms form. Their roar, she writes, is “like a train going through a tunnel.”",
+    "Meanwhile in Turin, the AC keeps humming, and down a street flanked by noble buildings, restaurants are setting up for dinner. But the city is slipping away from me, and a few pages later, when I come upon a girl of 16, it disappears completely. She is “standing atop a pile of rubble,” I read, “picking up bricks one by one, dusting them carefully and throwing them away again. Apparently her entire family was dead, buried underneath, and she had gone mad.” A family entombed by wreckage, a girl rummaging through their grave, insane with grief—how to bear the sight?",
+    "Vassiltchikov flees Berlin for the country. And once there, what do we find her doing? “I am reading many trashy books—to the disgust of the parents,” she reports. “I cannot concentrate on anything else, although Mamma keeps plying me with contemporaries’ memoirs about the Congress of Vienna and the Napoleonic Wars.”",
+    "The sight of a mother feeding her daughter edifying tomes about past wars while the present war is detonating around them, a scene at once touching and farcical, distracts me from something else, something so ordinary that it eludes notice. The young princess escapes Berlin, and, having escaped, proceeds to escape into books. The moment she arrives, she sets off for an elsewhere.",
+    "Does that ring a bell? Am I not doing the same thing right now as I read this entry in her diary? Hardly have I landed at the destination of my travels when I lie down to read about someone else’s travels. Is what I do in fact not stranger still? After all, Marie Vassiltchikov has just survived some version of hell and, in my view, with all due respect to the elder princess, has earned all the escapism she’d care to indulge in. I, on the other hand, have no excuse. I have journeyed to this magnificent city at considerable effort and expense with no aim other than to relish its magnificence. And what do I do at the first opportunity? I head back to Berlin, not the charmingly scruffy place I left behind a few days ago but a ghastly landscape of mayhem and madness. Should I, like Vassiltchikov and every other person in their right mind, not be escaping from this setting? Should I not put down the book and stroll to the restaurant I’ve booked? I should, but instead I do the opposite. I escape into the inferno."
+   ],
+   "v": 2,
+   "image": "https://cdn.lareviewofbooks.org/unsafe/fit-in/1200x0/filters:format(jpeg):quality(75)/https%3A%2F%2Fassets.lareviewofbooks.org%2Fuploads%2FAugustus_Leopold_Egg_-_The_Travelling_Companions_-_Google_Art_Project.jpg",
+   "title": "Small and Cheap and Common and Boring"
+  },
+  {
+   "url": "https://www.newscientist.com/article/2601034-new-scientist-book-club-how-urine-changed-the-course-of-human-history/",
+   "blurb": "Civilization rests on two chemical pillars. One is fire. The other is arguably more transformative: urine",
+   "publication": "New Scientist",
+   "seen": "2026-12-02T04:22:45+00:00",
+   "fetched": true,
+   "description": "The Age of Alchemy has just won the Royal Society Trivedi Science Book prize. As the New Scientist Book Club reads it, author Kit Chapman makes a case for the transformative powers of urine",
+   "paragraphs": [
+    "Imagine you could boil the development of science down to a single ingredient. A magical, mystical compound that transformed human history. Of course, science doesn’t work that way; even if breakthroughs shift the paradigm of our understanding, discovery doesn’t progress like a tech tree in a computer game, but as an interweaving tapestry of complementary and competing ideas and experimentation. Theories can bubble under the surface for centuries, overlooked because of politics or failure to realise their implications, while innovations can emerge from taking an idea in one industry and transplanting it to another. But, for a moment, try and picture what just one such ingredient could be. What would you pick?",
+    "For centuries, in medieval Europe, alchemists quested for the “Philosopher’s Stone” that would finally help them achieve their dreams of transmutation. It was a search doomed to failure from the very beginning. And yet, a far better idea was under their noses – or, rather, their underpants – the entire time. My pick? Urine has a strong case for being the most transformative substance in human history.",
+    "The development of civilisation was built on chemistry. It required the first chemical reaction we mastered – fire – to keep us warm, cook our food and smelt ores. But leatherwork played an equally key role. Urine is a source of urea, which bacteria can break down into ammonia, granting early humans easy access to a base that could soften organic matter and tan hides. Across the world, leatherwork became the cornerstone of survival for every civilisation, from the Americas to Europe, Africa and Asia: even cultures that didn’t develop a bronze age, such as the Aztec, or skipped it entirely, as seen in Sub-Saharan Africa, relied on leatherwork for clothes, structures, industry and commerce.",
+    "If the power of pee helped build civilisation, it would go on to be foundational in its upkeep. In ancient Rome, urine was so useful for laundries to keep togas whiter-than-white that Emperor Vespasian levied a tax on draining urinals. When his son complained, Vespasian’s response was blunt: pecunia non olet, money doesn’t stink. Part of the funds were used to build the Colosseum in Rome, today recognised as one of the wonders of the world.",
+    "The magic of urine filtered into what would become chemical science, too. Cheimeia, the artisanal trade secrets and recipes found in Alexandria, Egypt, that would later give rise to alchemy, recognised the value of urine. In the Leiden Papyrus X, part of a cluster of the only original manuscripts on alchemy’s origins we still have, you can find a recipe for faking gold using polysulfides. In it, the recipe suggests using the “urine of a small child”, although today our understanding of the chemical reaction that creates the effect means we know water is a better alternative.",
+    "From space-time to saunas, here are the very best popular science books published this year that you should be adding to your Christmas list",
+    "Fast-forward a thousand years, and the mass use of urine was commonplace around the world. It was still used for laundry and leatherwork, but was now also part of the burgeoning gunpowder industry. One of the key ingredients of this game-changing superweapon, the origins of which lie in Chinese herbal medicine, is saltpetre, or potassium nitrate. This was gathered from nitre beds, stinking manure heaps mixed with potash and mortar, all moistened with urine to claim the nitrates. This method, used from Europe to Japan, continued well into the 19th century; during the US Civil War, the Confederacy was using urine to keep its guns firing."
+   ],
+   "v": 2,
+   "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI320172312.jpg",
+   "title": "New Scientist Book Club: How urine changed the course of human history"
+  },
   {
    "url": "https://nymag.com/intelligencer/article/substack-hamish-mckenzie-emily-sundberg-max-stein.html",
    "blurb": "“It’s not going to replace 20,000 laid-off journalists.” Substack promised a new model for independent writing. Has that stalled?",
@@ -24,7 +83,8 @@
    "url": "https://thereader.mitpress.mit.edu/the-mexican-avant-garde-poet-who-fished-the-waves-of-early-radio/",
    "blurb": "What did the invention of radio have to do with an avant-garde poetic revolution? A great deal",
    "publication": "Mit",
-   "seen": "2026-12-01T06:48:33+00:00"
+   "seen": "2026-12-01T06:48:33+00:00",
+   "ftries": 1
   },
   {
    "url": "https://www.lrb.co.uk/the-paper/v48/n21/hal-foster/we-create-our-own-reality",

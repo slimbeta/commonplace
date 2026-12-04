@@ -1,6 +1,63 @@
 {
- "updated": "2026-12-03T04:55:29+00:00",
+ "updated": "2026-12-04T05:54:09+00:00",
  "articles": [
+  {
+   "url": "https://hedgehogreview.com/web-features/thr/posts/on-dissenters-and-martyrs",
+   "blurb": "To be a dissident means, quite literally, to sit apart. That distance lets them see what's wrong",
+   "publication": "The Hedgehog Review",
+   "seen": "2026-12-04T05:54:09+00:00",
+   "fetched": true,
+   "description": "A society doesn&rsquo;t need to produce martyrs&mdash;it would be a very cruel place if it did.",
+   "paragraphs": [
+    "Rome, April 27, 1937. Antonio Gramsci, 46 years old, dies from a cerebral hemorrhage at the Quisisana clinic, where he has spent the last two years of his life. He had been brought there from another clinic, in Formia, where the Fascist authorities had parked him when it was becoming clear that Gramsci’s health was deteriorating both rapidly and irreversibly, and that his death in prison would cost them international embarrassment. Although they used the innocuous phrase libertà condizionale (“conditional release”) when they left him half-dead in Formia, the trick would hardly fool anyone: Gramsci had always been in poor health, but his imprisonment since 1926 in various places across Italy, the brutal conditions in some of them, and the torturous transfers between prisons (one of them, from Ustica to Milan, lasted nineteen excruciating days) amounted to un lento assassinio (“slow murder”), as many have since observed.",
+    "As a prominent figure of the leftist intelligentsia, and indeed as a communist leader, Gramsci had been a major irritation for the Fascist regime since its inception. Thanks to his militant journalism, he had the ear of a good part of the Italian working class. Indeed, given his proven organizational skills, he had the potential to assemble an effective opposition to Mussolini. Granted, Gramsci didn’t have much actual power, but through words and deeds, he could set things in motion that could eventually topple the regime. Given all this, his neutralization was only a matter of time. Eventually, it happened in November 1926, as part of a fresh wave of violent repressions. Even though, as a member of the Italian Parliament (where he was representing the Communist Party), Gramsci had parliamentary immunity, he was arrested and handed a long prison sentence. At his trial, before the Fascist Special Tribunal, the prosecutor showed a curious, flattering interest in his intellectual abilities: “For twenty years we must stop this brain from functioning,” he urged the court. Ironically, not only did they fail in this effort, but for all the horrendous conditions of detention, it was during his imprisonment that Gramsci produced his masterpiece: the Quaderni del carcere (Prison Notebooks).",
+    "Flossenbürg Concentration Camp (Flossenbürg, Bavaria), 9 April 1945. Dietrich Bonhoeffer, aged 39, is executed by hanging, having been condemned to death by an SS court in the camp one day before. No serious evidence against the accused was presented at the trial, no witnesses brought, and no records of the proceedings kept. The execution was part of a prolonged campaign of reprisals that followed the failed attempt on Hiler’s life on July 20, 1944. Bonhoeffer knew people who had been involved in the plot, but he could not have been personally involved, even if he had wanted to, for he had been imprisoned since April 1943—first in Berlin, then at Buchenwald, and finally at Flossenbürg.",
+    "Before his arrest, Bonhoeffer had spent a whole decade opposing the Nazi regime. Only days after Hitler’s takeover on January 30, 1933, he delivered a radio address (“The Younger Generation’s Altered Concept of Leadership”), in which he denounced the idolatry that the newly appointed chancellor had already begun to attract. A political leader who makes himself into a Messiah, thought Bonhoeffer, should worry everybody, and especially Christians, because he is thus “mocking God.” The radio transmission was cut off before the speaker could finish his address. It was a sign of things to come."
+   ],
+   "v": 2,
+   "image": "https://s3.amazonaws.com/hedgehogreview-prod/images/506a04945757d3fb6ecf07c8491408d5.1500.jpg",
+   "title": "On Dissenters and Martyrs"
+  },
+  {
+   "url": "https://www.bostonreview.net/articles/what-are-authors-for/",
+   "blurb": "Who cracked the Riemann Hypothesis? A human-authored proof is incomplete; an AI proof is unintelligible",
+   "publication": "Boston Review",
+   "seen": "2026-12-04T05:54:09+00:00",
+   "fetched": true,
+   "description": "Traditional mathematical authorship has broken down in the wake of AI-generated proofs—most recently, of the Riemann Hypothesis. That spells crisis, but also opportunity.",
+   "paragraphs": [
+    "On November 20, a short note published online by Anthropic mathematics researcher Levent Alpöge declared that the most famous conjecture in mathematics, the Riemann Hypothesis, had finally been proven with the help of Claude, Anthropic’s AI model. (Just which version of Claude he used he did not disclose, but it is certainly not public, available only to insiders.) The four-page announcement—in which Alpöge describes how Claude “flew, and danced, and sparkled near [the] finish line” of the proof—has thrilled and devastated a mathematical community already reeling from the many dozens of significant AI results announced in the last few months.",
+    "Alpöge’s proof—or should that be “Claude’s proof”?—does not resemble mathematical proofs as you might remember them from high school algebra or geometry. It is not a written document with a sequence of equations, text, and diagrams. In fact, it does not adopt any of the professional conventions of mathematical research papers. On the contrary, it is written in a mathematical formalization language called Lean; it contains no narrative pointers to guide the reader through its strategy; it makes no references to the works of other mathematicians on which it depends; and it is massively bloated, running to seventeen million lines of code.",
+    "Mathematicians have been warning, with increasing urgency, that AI will produce lengthy “proofs” of important results that not only generate no insight but that no human can even understand. As Michael Harris wrote in these pages earlier this year, numerous mathematicians have shared the “nightmare” of the Riemann Hypothesis being resolved by “a million-line proof that no less definitively marks the defeat of human understanding.” Now this particular nightmare seems to have become a waking reality. Brian Conrad, a mathematician at Stanford, called the publication of material that Alpöge admits he doesn’t understand “frankly completely outrageous.”",
+    "Traditional mathematical proof depends on human understanding, human reading, and human discussion. With the Alpöge/Claude result, this process has been replaced by mechanistic validation. In the days after the proof was released, teams of both paid professionals and volunteers worked around the clock to “verify” it—by checking, for instance, that the code compiles; that it incorporates no readily detectable bugs; and that the formal statement that has been proven is a correct and complete encapsulation of the conjecture. So far, the code appears to have passed all these tests, and few mathematicians seem to harbor any serious belief that the Alpöge/Claude proof will be found to be invalid. Making sense of it, however, is another matter.",
+    "The proof marks the culmination of years of work in mathematical formalization in general and Lean in particular. Originally developed in 2013 by Leonardo de Moura, a researcher at Microsoft, the open-source software is now supported by an unusual corporate structure: a Focused Research Organization (FRO). The model, developed by MIT scientists in 2020 and backed by billionaires such as Eric Schmidt and Ken Griffin, aims to “unblock” progress in science and technology. FROs are set up as nonprofits, but their purpose is to advance the basic science and technical research on which corporate profits depend—hence their lavish funding by Big Tech. This July, Amazon announced it was committing to “substantial, long-term financial support” for the Lean FRO."
+   ],
+   "v": 2,
+   "image": "https://www.bostonreview.net/wp-content/uploads/2026/12/leancode.png",
+   "title": "What Are Authors For?"
+  },
+  {
+   "url": "https://www.noemamag.com/a-wikipedia-of-alternative-facts/",
+   "blurb": "A key source for training LLMs, Wikipedia has come under attack for being too globalist, academic, secular, and progressive",
+   "publication": "Noema",
+   "seen": "2026-12-04T05:54:09+00:00",
+   "fetched": true,
+   "description": "After 25 years, Wikipedia is more important than ever to the internet’s infrastructure — and the threats it faces have never been greater.",
+   "paragraphs": [
+    "Claire Wilmot is a writer, researcher and investigative journalist. She is also a visiting postdoctoral fellow at the London School of Economics.",
+    "Last November, shortly after Wikipedia cofounder Jimmy Wales launched his new book on what the free encyclopedia can teach us about rebuilding trust in polarized societies, CNN’s Walter Isaacson asked him about its commitment to “neutrality.” Isaacson noted that Wikipedia had been criticized by some on the American right, like Elon Musk, its cofounder Larry Sanger and Republican lawmakers, who accuse the site of a left-wing, “academic” bias.",
+    "Wales explained that a peer-reviewed medical paper would carry more weight on Wikipedia than, say, a claim in a tabloid newspaper. Which made sense, because Wikipedia shares the goal of early modern encyclopedists like Denis Diderot: to gather credible human knowledge “scattered over the surface of the earth.” Isaacson pushed Wales further. What did Wales think about the Wikipedia entries for Donald Trump or Gaza? Did he think articles like these lived up to Wikipedia’s commitment to providing unbiased information?",
+    "“I just read [the page titled ‘Gaza genocide’] last night,” Isaacson said. “It says the Gaza genocide is the ongoing, intentional and systematic destruction of the Palestinian people in the Gaza Strip carried out by Israel.”",
+    "“I think that’s one of the worst Wikipedia entries I’ve seen in a long time,” Wales replied. “It needs to change. It doesn’t live up to our standards of neutrality.”",
+    "Despite helping found Wikipedia, Wales has no special editorial privileges over other editors, who are all unpaid volunteers. He “very rarely” intervenes in community discussions, he told me over a Zoom call from his home in London, because when he does weigh in, it can cause a stir. This time, it provoked an uproar.",
+    "This incident is emblematic of our epistemologically troubled times, where facts have an ambiguous relationship to evidence and ever less power to persuade or compel change. Neutrality and objectivity, the Enlightenment ideals Wikipedia aspires to, are increasingly invoked as tools to remake the world rather than understand it.",
+    "The committed Wikipedia editors I spoke to did not consider themselves very political; their allegiance is primarily to policies, facts, and methods. But as AI chatbots increasingly regurgitate Wikipedia’s content, Wikipedians are being dragged into the crosshairs of the culture war. The site’s role in determining AI outputs has also galvanized its critics — the Trump administration recently joined a host of authoritarian governments who have attacked the site. At 25, Wikipedia has never been more important to the internet’s infrastructure, and the threats it faces have never been greater.",
+    "When I spoke to Wales the month after that CNN appearance, he told me that he took issue with the entire framing of the Gaza genocide page. He’d said as much the day before his CNN appearance, in a statement posted under his Wikipedia username, “JimboWales.” In his post, Wales suggested a more “neutral” approach to the page would note: “Multiple governments, NGOs, and legal bodies have described or rejected the characterization of Israel’s actions in Gaza as genocide.”"
+   ],
+   "v": 2,
+   "image": "https://noemamag.imgix.net/2026/12/SR-for-Noema_Wikipedia_Horizontal-DOUBLESIZE-scaled.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=f9b8b732b48b4ed477219058a3e976db",
+   "title": "A Wikipedia Of Alternative Facts?"
+  },
   {
    "url": "https://www.theguardian.com/books/2026/nov/28/sly-subversive-and-surprisingly-modern-why-agatha-christie-is-still-making-a-killing",
    "blurb": "Agatha Christie's prose could be workaday, her stories clunky and rushed. Yet she remains mercilessly compelling",
@@ -140,7 +197,7 @@
    "blurb": "What did the invention of radio have to do with an avant-garde poetic revolution? A great deal",
    "publication": "Mit",
    "seen": "2026-12-01T06:48:33+00:00",
-   "ftries": 2
+   "ftries": 3
   },
   {
    "url": "https://www.lrb.co.uk/the-paper/v48/n21/hal-foster/we-create-our-own-reality",

@@ -1,12 +1,24 @@
 {
- "updated": "2026-12-12T03:19:26+00:00",
+ "updated": "2026-12-12T19:34:13+00:00",
  "articles": [
   {
    "url": "https://asteriskmag.substack.com/p/the-rise-and-fall-of-victorian-poetry",
    "blurb": "Victorian intellectuals feared the march of science would kill poetry. Mass democracy was the greater threat",
    "publication": "Asteriskmag",
    "seen": "2026-12-11T10:11:18+00:00",
-   "ftries": 1
+   "ftries": 2,
+   "fetched": true,
+   "paragraphs": [
+    "In the third decade of the 19th century, the second generation of British Romantic poets died with beat-like precision. Keats in 1821. Shelley in 1822. Byron in 1824. The elder Romantics, Samuel Taylor Coleridge and William Wordsworth, outlasted their younger compatriots by a few more decades. By the 1830s, much of the literary establishment believed that the future of poetry was bleak. They were wrong.",
+    "By the last decade of the century, the situation was quite different. Excellent poets of all stripes had flourished. Poetry recitation blanketed every English elementary school, and a general anthology like The Oxford Book of English Verse (1900) — which would come to be a regular sight in the trenches in 1914 — could sell more than 500,000 copies over the next four decades through 21 consecutive printings.",
+    "But the importance of good poetry in the emerging mass culture could not last forever, and the heyday of the last few decades of the 19th century gave way to a limpid stagnation in new verse at the beginning of the next (Poet T.W.H. Crosland in 1903: “The demand for poetry-books by new writers has practically ceased to exist”) — a leading indicator of the serious trouble that poetry would face during the rest of the century. The immediate successors to the Victorians were weighed down by their forebears’ success — either unable to bring new forms to popular and critical attention or unable to work outside the calcified forms they had been handed. A brief revival was shattered by the horrific slaughter of the First World War. In the decades following the war, the state rolled back its institutional support for English poetry: Schoolchildren had stopped memorizing poetry by the 1950s, and the position of Poet Laureate became irrelevant. Poetry’s cultural cache — in both widespread readership and formal vitality — has never again approached its Victorian heights.",
+    "How was good English poetry so prominently established within society during the Victorian period? How did it all fall apart?",
+    "In 1821, Percy Bysshe Shelley could claim that “poets are the unacknowledged legislator of the world.” Just a few years later, poetry was dead. Hugh Walker’s 1910 magisterial The Literature of the Victorian Era notes dryly that “the years 1825 to 1840 show a comparatively meagre list of memorable works.”1 Consumers seemed to agree. By 1830, John Murray II, the famed publisher of Byron, Scott, and Coleridge, decided, in the words of his biographer, “to refuse all original works.”2",
+    "From one perspective, poetry’s demise was simple economics: Poetry had sold well when paper prices were high during the Napoleonic wars — but cheap paper made periodicals and newspapers far more attractive for both publishers and consumers. According to Lee Erickson’s The Economy of Literary Form, “The English poetry market peaked in 1820, when more than 320 volumes of poetry were published” and had collapsed to “a low of 110 volumes in 1832.”3 The chief popular medium for poetry during this period was increasingly the Annuals — gift books made up of a hodgepodge of engravings, sentimental poems, and short stories. They were widely scorned by poets because “much of the poetry in the Annuals simply described the engraved plates,” and even this trite, commercialized medium “provided an inadequate shelter for poetry against the ever-rising tide of the periodicals.”4"
+   ],
+   "v": 2,
+   "image": "https://substackcdn.com/image/fetch/$s_!2ytm!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F51168f7d-dba6-46b0-bccd-bbcb93dc4185_1500x669.jpeg",
+   "title": "The rise and fall of Victorian poetry"
   },
   {
    "url": "https://literaryreview.co.uk/tall-order",

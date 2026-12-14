@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-12T19:34:13+00:00",
+ "updated": "2026-12-14T00:50:02+00:00",
  "articles": [
+  {
+   "url": "https://www.wsj.com/arts-culture/books/the-performance-of-art-review-a-clash-of-art-and-life-38d2f50e?st=vEbu89&reflink=desktopwebshare_permalink",
+   "blurb": "James McNeill Whistler had a gift for making enemies. The most memorable was his onetime disciple Oscar Wilde",
+   "publication": "The Wall Street Journal",
+   "seen": "2026-12-14T00:50:02+00:00"
+  },
+  {
+   "url": "https://chronicleofhighereducation.substack.com/p/michael-clune-i-was-wrong-about-ai",
+   "blurb": "“A future where no one knows the difference between AI literature and human literature is not a brave new literary world. It is a world without literature at all”",
+   "publication": "Chronicleofhighereducation",
+   "seen": "2026-12-14T00:50:02+00:00"
+  },
+  {
+   "url": "https://lareviewofbooks.org/article/humanitys-final-age-the-religion-of-technology-in-the-age-of-ai/",
+   "blurb": "“If we don’t make it, someone else will.” That mantra, in full effect with AI, conceals some of the deepest convictions in Western culture",
+   "publication": "Los Angeles Review of Books",
+   "seen": "2026-12-14T00:50:02+00:00",
+   "fetched": true,
+   "description": "Rereading David F. Noble’s ‘The Religion of Technology’ in the age of AI.",
+   "paragraphs": [
+    "WHETHER IT’S THE SAVIOR of humanity or a harbinger of the apocalypse, AI has occasioned much talk about the end of the world and the fate of our species. In the 1990s, the philosopher Nick Land foretold how the combined forces of capitalism and artificial intelligence would burn through the fuel of human labor and reach a planetary singularity, leaving our species behind in the dust. In 2026, Land made his first public appearance in a decade at an event in San Francisco, where employees of various AI companies crowded into a mansion and wondered if the future that Land predicted in the ’90s had already arrived. Soothsaying is increasingly commonplace in tech spaces. Long before Grok and ChatGPT, Elon Musk compared the eventuality of artificial general intelligence to “summoning the demon,” and OpenAI cofounder Ilya Sutskever considered building a doomsday bunker in case AGI leads to the rapture.",
+    "Peter Thiel, who was among the first investors in OpenAI, takes a different view. For Thiel, regulating AI development might deliver control over science and technology to the Antichrist, who would leverage fear to accrue power. Some Catholic commentators have branded Thiel’s provocations heresy, with one asking, “Should we burn Peter Thiel?” In 2024, at the home of Garry Tan, chief executive of start-up accelerator and venture capital firm Y Combinator, Thiel discussed Christian theology at the first ACTS 17 event. ACTS 17 (Acknowledging Christ in Technology and Science) is one of numerous faith groups that are popping up around the industry, like the Bay Area Center for Faith, Work & Tech, led by pastor Paul Taylor, a former Oracle employee. These theological ripples go beyond the tech industry’s elite, as workers in the famously countercultural milieu of Silicon Valley have also been turning to Christianity.",
+    "Visions of apocalypse, new heresies sprung from the mouths of billionaires, and religious revivals among executives and the rank and file: Why has theology blossomed in the midst of the AI boom? Some commentators have dismissed these developments as the tech industry trying on religious garb or as a mere “marriage of convenience” between Christianity and Silicon Valley. Yet the relationship between religion and technology that we’re witnessing today may be less an an aberration than a reemergence. Such is the view derived from revisiting a book that made the case, nearly three decades ago, that technology is religious—not by way of metaphor, but via inheritance.",
+    "In The Religion of Technology: The Divinity of Man and the Spirit of Invention (1997), historian David F. Noble chronicles how technological progress and Christian theology are intertwined in a genealogy that goes back to the early Middle Ages. It is, he argues, a modern idea, emerging in the Enlightenment, that religion and technology stand at odds with each other.",
+    "In the sixth century, Benedict of Nursia formed the Benedictine Order and codified the development of the practical arts as a vital aspect of monastic life. Benedictine monks increasingly viewed the application of these practical arts as a spiritual endeavor, and their innovations in such technologies as watermills, windmills, and agricultural methods sparked a “medieval industrial revolution” that elevated the status of technology within Western Europe."
+   ],
+   "v": 2,
+   "image": "https://cdn.lareviewofbooks.org/unsafe/fit-in/1200x0/filters:format(jpeg):quality(75)/https%3A%2F%2Fassets.lareviewofbooks.org%2Fuploads%2FBamberg_Apocalypse_Msc.Bibl.140_0070._32v_The_beast_of_the_sea_miniature.jpg",
+   "title": "Artificial Eschatology"
+  },
   {
    "url": "https://asteriskmag.substack.com/p/the-rise-and-fall-of-victorian-poetry",
    "blurb": "Victorian intellectuals feared the march of science would kill poetry. Mass democracy was the greater threat",

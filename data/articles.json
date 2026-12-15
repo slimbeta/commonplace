@@ -1,19 +1,52 @@
 {
- "updated": "2026-12-14T15:35:34+00:00",
+ "updated": "2026-12-15T12:38:50+00:00",
  "articles": [
+  {
+   "url": "https://www.commonwealmagazine.org/stern-alex-physical-media-critic-at-large",
+   "blurb": "In an era of Netflix and Spotify, “platform fatigue” has taken hold. Is a return to physical media — CDs, DVDs — the answer?",
+   "publication": "Commonweal",
+   "seen": "2026-12-15T12:38:50+00:00",
+   "fetched": true,
+   "description": "To encounter a movie as a physical object is to assert its dignity and its value and the value of our confrontation with it.",
+   "v": 2,
+   "image": "https://www.commonwealmagazine.org/sites/default/files/styles/facebook_ratio/public/Stern%20%2810%29.jpg?h=96a96008&itok=WFFkbxOZ"
+  },
+  {
+   "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+   "blurb": "Capitalism was supposed to thrive best under liberal democracy. It has done just as well under autocrats",
+   "publication": "Aeon",
+   "seen": "2026-12-15T12:38:50+00:00",
+   "fetched": true,
+   "description": "The economic order that made the modern world is as much Asian as European. Only its full history can explain the present",
+   "paragraphs": [
+    "All illustrations from the Maqāmāt al-Ḥarīrī (c1237) by Yahya ibn Mahmud al-Wasiti. Courtesy the Bibliothèque nationale de France, Paris",
+    "Misreading history can make it difficult to make sense of the present, and even have real-world consequences. Think of the current reshuffling of the balance of economic power from the heartlands of the West to Asia, especially China. Europe and the United States are losing their long-held position at the lone centre of the global economy as Asian countries surpass them in economic growth and productivity gains and catch up in dynamic technologies such as AI and biotech. Europeans and Americans find it challenging to understand this strange new world. Accustomed to the economic hierarchies that have structured the world and Western thought for more than two centuries, they struggle to bring this shift into focus and, even more, to explain it.",
+    "Wasn’t capitalism – the revolutionary logic of economic life that underlies the spectacular growth in production and consumption during the past 500 years – a European invention? Was it not born in the crucible of long-distance trade in 13th-century Florence or Venice? Or at the gates of Wittenberg, where Luther staked out his claim to Christianity? If not then, surely its birth can be traced to a new kind of class struggle in the southern English countryside? Or to the incipient factories of Lancashire of the late 18th century? For generations, European scholars, ideologues and others have told a story about capitalism that made Europe not just unique (which it was) but which described European centrality as timeless and, by implication at least, eternal. Depending on ideological proclivities, they have depicted the continent and its offshoots such as the US as special because of their distinctively rational religious beliefs, their Enlightenment traditions, their geography, climate, political and business institutions, class structure or, in the most racist formulations, the biology of their people.",
+    "Such readings of capitalism’s history are numerous and span a wide range of ideological and methodological preferences. Robert Brenner locates what scholars call capitalism’s ‘big bang’ in the peculiar class structure of the English countryside. Niall Ferguson identifies six ‘killer apps’ that set the West apart from the rest of the world, David Landes points to a unique combination of institutions, geography and culture, and Joel Mokyr sees an ‘Industrial Enlightenment’ as the source of Europe’s rise. For Max Weber, a distinctively European rationality prepared the continent for the capitalist revolution, while W W Rostow describes a sequence of economic stages, first realised in Britain, that every other country was destined to follow. Eric Hobsbawm, by contrast, reserves his moral judgment on the past two centuries, from the enlightened bourgeois civilisation of the 19th century to the ‘age of extremes’ of the 20th, for events in Europe, the continent he treats as decisive. In Why Nations Fail (2012), Daron Acemoglu and James Robinson see ‘inclusive institutions’, first established in England, as the key to capitalism’s dynamic. These writers disagree with one another, and each has made important contributions, but they share a heavily Europe-focused account of capitalism’s history."
+   ],
+   "v": 2,
+   "image": "https://images.aeonmedia.co/images/ef0f8bc9-4b1a-4698-9b67-6bd5a379ed73/essay-al-hariri-traders-v2.jpg?width=1200&quality=75&format=jpeg",
+   "title": "We need to rethink global capitalism to see Asia’s role"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/14/dining/mfk-fisher-books-food-writing.html?unlocked_article_code=1.X1E.CBda.kvJqQ3QolDih&smid=url-share",
+   "blurb": "M.F.K. Fisher was an admitted misanthrope: cruel, dismissive, snobby — though she was almost never snobby about food itself",
+   "publication": "The New York Times",
+   "seen": "2026-12-15T12:38:50+00:00"
+  },
   {
    "url": "https://www.wsj.com/arts-culture/books/the-performance-of-art-review-a-clash-of-art-and-life-38d2f50e?st=vEbu89&reflink=desktopwebshare_permalink",
    "blurb": "James McNeill Whistler had a gift for making enemies. The most memorable was his onetime disciple Oscar Wilde",
    "publication": "The Wall Street Journal",
    "seen": "2026-12-14T00:50:02+00:00",
-   "ftries": 1
+   "ftries": 2
   },
   {
    "url": "https://chronicleofhighereducation.substack.com/p/michael-clune-i-was-wrong-about-ai",
    "blurb": "“A future where no one knows the difference between AI literature and human literature is not a brave new literary world. It is a world without literature at all”",
    "publication": "Chronicleofhighereducation",
    "seen": "2026-12-14T00:50:02+00:00",
-   "ftries": 1
+   "ftries": 2
   },
   {
    "url": "https://lareviewofbooks.org/article/humanitys-final-age-the-religion-of-technology-in-the-age-of-ai/",

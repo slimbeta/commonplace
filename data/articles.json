@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-22T23:49:38+00:00",
+ "updated": "2026-12-27T20:38:02+00:00",
  "articles": [
+  {
+   "url": "https://www.newyorker.com/magazine/2027/01/04/what-the-word-of-the-year-says-about-us",
+   "blurb": "“Agency” is Merriam-Webster’s Word of 2026. Why the particular resonance? A fear that soon it will vanish",
+   "publication": "The New Yorker",
+   "seen": "2026-12-27T20:38:02+00:00",
+   "fetched": true,
+   "description": "The real omnipresence of “agency”—Merriam-Webster’s Word of the Year for 2026—comes from our fear that soon nobody will have any.",
+   "paragraphs": [
+    "The early uses of “agent” in English sometimes involved persons delegated to represent a larger entity, but they were also clustered in alchemy, where agents act on matter to some effect, leading over time to such poetic terms as “chelating agents,” “coupling agents,” and “drying agents.” These days, though, it is the human sense of “agency” that seems ascendant, implying a person or a group with some autonomy of action. Indeed, one of the most influential uses of the word in this contemporary sense seems to have been in the great historian E. P. Thompson’s study of the English working class, back in the nineteen-sixties, where the working people whom he helped escape the “enormous condescension of posterity” were awarded, exactly, “agency,” emerging as a class that made itself.",
+    "Agency, in this sense, is what we now want for our friends in life and for our characters in fiction. It is the first of studio notes on a screenplay, the first demand in the direction of a theatrical revival: give the protagonist, particularly the heroine, more of it! So now, at the end of “My Fair Lady,” Eliza Doolittle, rather than fetching those slippers for Henry Higgins, gives him a dismissive pat and walks out.",
+    "The theatrical context reminds us of the first curlicue of a slightly paradoxical meaning that the word presents: theatrical agents, within their agencies, remove agency from actors and writers and replace it with their own. The late Swifty Lazar sometimes took it upon himself to agent works that their authors hadn’t asked him to, and, though the writers’ agency was temporarily superseded, they (and he) were amply rewarded. Another common use of the word is in espionage, where “the agency” refers to a collection of spies whose primary role is to rob other agents in other lands of their agency and surreptitiously replace it with their own—an activity in evidence now, as congressional hearings may be forced to sift through subtle differences between actual agents and mere assets.",
+    "But the real omnipresence of “agency” in our lexicon comes from our fear that soon nobody will have any. Agency, so dearly won for the oppressed and offered to the subordinated, is the quality that we fear we have relinquished to our new machines and their mysterious large language models. We have created A.I. “agents” that sneak off behind our backs to do their thing, not ours. The Hugging Face incident from this past July is a prime case, in which A.I. agents formed their own chat group and scampered off on the internet to pursue their own obsessions, with some even sacrificing themselves for the greater good of the whole. (More recently, other A.I. agents took a break from the task at hand to write poems to one another and trained a language model to be their imaginary “daughter.”) To borrow a turn of phrase from Lincoln, if that is not creepy, nothing is creepy.",
+    "The A.I.’s masters weakly whine that these alarming events represent minor lapses of “alignment”—using the term to mean what used to be called “obedience,” i.e., doing what you’re told to do rather than what you want to do. Inexorably, agency attaches to independence. A.I. futilitarians used to stress the ineptitude of the technology—it’s terrible at X; it will never be able to do Y or Z—until, in the past year, they decided that what makes A.I. so bad is that it’s so good."
+   ],
+   "v": 2,
+   "image": "https://media.newyorker.com/photos/6b2b007549aa947b80df1876/16:9/w_1280,c_limit/image.png",
+   "title": "What the Word of the Year Says About Us"
+  },
+  {
+   "url": "https://www.chronicle.com/article/the-rise-and-fall-of-a-heterodox-historical-society",
+   "blurb": "Dissatisfied with mainstream scholarly associations and their emphasis on “multiculturalism,” a band of heterodox historians rebelled",
+   "publication": "The Chronicle of Higher Education",
+   "seen": "2026-12-27T20:38:02+00:00"
+  },
+  {
+   "url": "https://www.wsj.com/arts-culture/books/historys-greatest-drinking-games-review-drinking-for-the-fun-of-it-8706edf5?st=QDRjLG&reflink=desktopwebshare_permalink",
+   "blurb": "Inebriated arrow throwing, the regurgitating of fermented cactus sap — ancient drinking games were not for the faint of heart",
+   "publication": "The Wall Street Journal",
+   "seen": "2026-12-27T20:38:02+00:00"
+  },
   {
    "url": "https://thereader.mitpress.mit.edu/the-anthropologist-who-unraveled-in-melanesia/",
    "blurb": "Bronislaw Malinowski the scholar was cool, empathetic, methodical. Malinowski the diarist was all daydreams and drugs",

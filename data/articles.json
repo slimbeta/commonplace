@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:38:02+00:00",
+ "updated": "2026-12-28T01:00:03+00:00",
  "articles": [
   {
    "url": "https://www.newyorker.com/magazine/2027/01/04/what-the-word-of-the-year-says-about-us",
@@ -23,13 +23,15 @@
    "url": "https://www.chronicle.com/article/the-rise-and-fall-of-a-heterodox-historical-society",
    "blurb": "Dissatisfied with mainstream scholarly associations and their emphasis on “multiculturalism,” a band of heterodox historians rebelled",
    "publication": "The Chronicle of Higher Education",
-   "seen": "2026-12-27T20:38:02+00:00"
+   "seen": "2026-12-27T20:38:02+00:00",
+   "ftries": 1
   },
   {
    "url": "https://www.wsj.com/arts-culture/books/historys-greatest-drinking-games-review-drinking-for-the-fun-of-it-8706edf5?st=QDRjLG&reflink=desktopwebshare_permalink",
    "blurb": "Inebriated arrow throwing, the regurgitating of fermented cactus sap — ancient drinking games were not for the faint of heart",
    "publication": "The Wall Street Journal",
-   "seen": "2026-12-27T20:38:02+00:00"
+   "seen": "2026-12-27T20:38:02+00:00",
+   "ftries": 1
   },
   {
    "url": "https://thereader.mitpress.mit.edu/the-anthropologist-who-unraveled-in-melanesia/",

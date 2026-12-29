@@ -1,26 +1,114 @@
 {
- "updated": "2026-12-29T10:50:52+00:00",
+ "updated": "2026-12-29T18:47:18+00:00",
  "articles": [
+  {
+   "url": "https://www.wsj.com/arts-culture/books/hawking-review-a-partial-history-of-a-physicist-426afae0?st=uTQg2F&reflink=desktopwebshare_permalink",
+   "blurb": "College-aged Stephen Hawking fell asleep to a looped recording of his own voice endlessly repeating the phrase “you are a genius”",
+   "publication": "The Wall Street Journal",
+   "seen": "2026-12-29T18:47:18+00:00"
+  },
+  {
+   "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/",
+   "blurb": "Rainer Maria Rilke’s “Unknown Woman.” Honorable spirits, he quipped, have better things to do than haunt dinner parties",
+   "publication": "The Public Domain Review",
+   "seen": "2026-12-29T18:47:18+00:00",
+   "fetched": true,
+   "description": "In 1912, Rainer Maria Rilke travelled to Spain after an Unknown Woman materialised during a Duino Castle séance, promising to meet him in Toledo, on a bridge flanked by towers. To mark the centenary of the poet’s death, Sandra Richter recounts the Spanish adventure, during which Rilke feasted on the works of El Greco, communed with goats, and wrote some of his most visionary poetry.",
+   "paragraphs": [
+    "Pencil sketch of Rainer Maria Rilke by Leonid Pasternak, ca. 1900, which served as a study for his ca. 1928 portrait of Rilke — Source.",
+    "The Unknown Woman’s prophecy went like this: Red wine — glowing embers — steel — chains — churches — bloody chains.1",
+    "In September and October of 1912, the Austrian poet Rainer Maria Rilke took part in several séances at Duino Castle while staying with his patron, Princess Marie of Thurn and Taxis. The mediums were Alexander (“Pascha”), a son of the Princess who was blessed with the gift, and another woman of his acquaintance. They made use of what was called a planchette, an oval board that was mounted on two rollers and had a pen threaded through it. That pen, secured with clamps or screws, would rest like a movable third leg on the sheet of paper placed underneath. The medium would then place their hand on top of the planchette and apply small amounts of pressure, which made the pen move around, thus producing markings on the paper. For the medium, whose view was obstructed by the board, those markings were impossible to see and difficult to control — an ideal instrument, then, for writing that was as if it were automatic, as if guided by the hand of a spirit. . .",
+    "In the circles in which the Princess moved — filled with time-rich aristocrats and wealthy patrons as well as certain Surrealists and the Prague Circle of poets around Franz Kafka — the planchette was used for reasons of spiritualist, social, and literary interest. The Princess, a member of the Society for Psychical Research, liked to present herself as something of an expert in the field. She used the vocabulary of the initiated: on the night in question in Duino, for instance, she might have said that the group was “en rapport” with the astral realm.2",
+    "Rilke had been familiar with spiritualist ideas since childhood, by way of his mother. He had studied the work of parapsychologist Camille Flammarion and for a long time, as late as the age of twenty-three, had wanted to become one of Flammarion’s “initiates”.3 To that end, Rilke had sought advice from the spiritualist Karl Freiherr du Prel, to whom he gifted his early 1896–97 collection Christus / Elf Visionen (Visions of Christ).4 Rilke had also been fascinated by Karl Krall’s Elberfeld horses, which around the turn of the century had allegedly been capable of doing arithmetic and other mathematical operations. Rilke believed in the elevation of the human into the cosmic; to the Princess, he seemed like “a child exposed to the dark phantoms of the night, but also to sublime visions.”5 It was for good reason that she had dubbed him “Doctor Serafico”, in reference to the thirteenth-century mystic and theologian.6"
+   ],
+   "v": 2,
+   "image": "https://pdr-assets.b-cdn.net/essays/rilke-in-spain/rilke-el-greco-thumb3.jpg",
+   "title": "“Can You Feel the Angel?”: Rilke in Spain and the Spirit World"
+  },
+  {
+   "url": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+   "blurb": "Brutish, violent, and dumb. Most of the stories we tell about Neanderthals are actually confessions about ourselves",
+   "publication": "Aeon",
+   "seen": "2026-12-29T18:47:18+00:00",
+   "fetched": true,
+   "description": "Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been ‘good to think with’",
+   "paragraphs": [
+    "Neanderthals were invented in literature before they were discovered as fossils, a deep prehistory that has never been fully told. Their modern cultural origins trace back to the medieval Wild Man, a mythical figure lacking reason and carrying into the human world signs of animality. The earliest representations, including Chrétien de Troyes’s 12th-century poem Yvain: The Knight of the Lion, describe the Wild Man as an ugly, hairy being carrying a club, living in caves at the edges of civilisation, with cannibalistic tendencies and unruly lust. Hovering between nature and culture, the figure spread widely through medieval literature and art. The Wild Man, like his distant heir, the Neanderthal in popular imagination, was a human being bereft of language and culture, a hairy, brutish figure whose deficits affirmed claims about human exceptionalism. By the 15th century, a gentler, wiser Wild Man anticipated the birth of a modern Neanderthal considered just like – and, perhaps, even better than – us.",
+    "Yet the Wild Man’s darker identity persisted, taking on new forms as Europeans ventured beyond their borders. Early explorers, conquistadors and missionaries in the New World turned Indigenous peoples into savage ‘Wild Men’, attributing to them cannibalism, violence, unruly sexuality and lack of culture. Early naturalists speculated on the close anatomical relationships between humans and apes, who came to embody many of the traits once attributed to the medieval Wild Man. These figures – the ‘savage’ and the ape – were to inform the identity of Neanderthals when the first named fossils were discovered in 1856.",
+    "Since then, scientists have struggled to make sense of them in tens of thousands of books, studies and articles. But the never-ending Neanderthal mystery is not just a chapter continuously rewritten in the scientific study of human origins, nor is it only about them. The purchase that Neanderthals have in fiction suggests our fascination has been mostly about our own, exceptional selves. Neanderthals have long been a mirror that reflects and refracts who we think we are. Our lesser doppelganger, a liminal figure who mediates between nature and culture, ‘Neanderthal Man’ has always been ‘good to think with’ – to adapt a phrase from the French anthropologist Claude Lévi-Strauss – in our ever-changing claims about human exceptionalism, our definitions of belonging and identity, and our anxieties about race and gender.",
+    "Over the years, we’ve witnessed the rehabilitation of Neanderthals in science and fiction, from brutish ape-men ‘Others’, to culturally endowed humans, to kindred just like ‘Us’. But the arc of their modern history has been fractured and fraught. What fiction and science share is a dialogue and a reflex: each time we draw Neanderthals closer, we find new reasons to push them away, because their nearness unsettles the line that we always seem to need to draw between us and them.",
+    "When a Neanderthal skullcap, discovered by quarry workers in a German cave in 1856, entered British debate, it did so amid a literary craze for sensational accounts of capturing ‘wild men of the woods’ and an anthropological science concerned with charting human difference through the measurement of skulls. The fierce dispute unfolded in the wake of 1859, an annus mirabilis for natural history, when two questions stirred true consternation: how far back did human history extend? And had humans, like other species, evolved through natural selection, as Charles Darwin’s newly published On the Origin of Species suggested? ‘Neanderthal Man’, as he quickly became known, stepped onto the stage amid the two debates and took the leading role in bringing them together. Was he an ape-man, a ‘missing link’ in the new theory of human origins, a modern ‘idiot’ suffering a severe pathology, a rickety Cossack from the Napoleonic Wars, or a member of the ancient races of Europe? The debate absorbed ideas about human difference, of course, especially the question of race, but it also drew on an older prehistory of myths and images: an archetype of a proximate, lesser human Other."
+   ],
+   "v": 2,
+   "image": "https://images.aeonmedia.co/images/feb1a67f-d9e0-4577-b031-ba920abf738e/essay-gettyimages-1294965815.jpg?width=1200&quality=75&format=jpeg",
+   "title": "What the science and fiction of Neanderthals says about us"
+  },
+  {
+   "url": "https://bookgossip.substack.com/p/the-literary-trends-we-need-to-end",
+   "blurb": "The publishing trends that need to die in 2027? Tradwives, romantasy, “weird-girl lit,” and “it”-girl discourse",
+   "publication": "Bookgossip",
+   "seen": "2026-12-29T18:47:18+00:00"
+  },
+  {
+   "url": "https://nautil.us/a-radical-twist-on-gaia-fifty-years-later-1287779",
+   "blurb": "Does Earth self-regulate? The Gaia hypothesis has gotten an unexpected boost from a scientist who was previously one of its sharpest critics",
+   "publication": "Nautilus",
+   "seen": "2026-12-29T18:47:18+00:00",
+   "fetched": true,
+   "description": "W. Ford Doolittle’s dramatic change of heart at the end of a storied career",
+   "paragraphs": [
+    "A little more than half a century ago, a radical proposition upended how we see our planet: that Earth behaves like a living organism. The hypothesis emerged from an unlikely meeting of three minds. Independent scientist James Lovelock—best known for inventing sensitive atmospheric detectors—sparked the concept. Lynn Margulis, the iconoclastic evolutionary biologist, supplied its biological foundations. And novelist William Golding, author of Lord of the Flies, named it after the primordial Greek Earth goddess—a moniker built to travel: Gaia.",
+    "It was a scientific bombshell. When Lovelock expanded the thesis in his 1979 book Gaia: A New Look at Life on Earth—arguing that living organisms actively interact with the atmosphere, oceans, and crust to form a self-regulating system that keeps the planet habitable—it became an international bestseller. To many readers, Gaia looked like a scientifically legitimized “Mother Earth.”",
+    "But critics argued that the idea was romanticized gobbledygook. One of the most prominent objectors was evolutionary molecular biologist W. Ford Doolittle of Dalhousie University. Two years after the publication of Lovelock’s book, Doolittle published a stinging rebuke in CoEvolution Quarterly titled “Is Nature Really Motherly?” Mainstream evolutionary biology quickly fell in behind Doolittle and Richard Dawkins (the other famous detractor): Planetary self-regulation, they argued, was “impossible in theory.” Never mind in practice.",
+    "In the forty years since his rebuke, Doolittle largely ignored the issue, at least formally. Then recently, he performed an unexpected intellectual pivot. In his landmark treatise Darwinizing Gaia: Natural Selection and Multispecies Community Evolution, published by MIT Press in 2024, Doolittle expands the Darwinian tent to make room for “Gaia 2.0.” In the book, Doolittle argues that mainstream evolutionary theory has focused too narrowly on material organisms rather than ongoing processes. This radical shift in perspective not only makes Gaia theoretically plausible, it broadens the future scope of evolutionary research.",
+    "Nautilus recently spoke with Doolittle about what prompted the book, his profound change of mind at the sunset of his career, and why it is dedicated to Lynn Margulis. Doolittle, 85, lives in Halifax, Nova Scotia, with his wife, Paddy Muir. His zest for life is palpable. Direct, concise, and deeply passionate, in our conversations he moved effortlessly across science, philosophy, and politics. Born in the United States, Doolittle has long made Canada his home (and is now a dual citizen). The week after our final conversation in October, he was invested as a Companion of the Order of Canada—the nation’s highest civilian honor.",
+    "His change of mind comes at a moment when science’s view of Gaia is deeply nuanced. While scientists broadly accept Gaia’s core empirical premise —that living organisms actively shape and regulate atmospheric and ocean chemistry—the idea that the Earth itself evolves by natural selection has been dismissed as implausible. Doolittle’s late-career work supplies the missing theoretical bridge, and in the process changes our understanding of natural selection. The following interview synthesizes our direct written correspondence with an extended conversational interview."
+   ],
+   "v": 2,
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2539606619.jpg",
+   "title": "A Radical Twist on Gaia, Fifty Years Later"
+  },
+  {
+   "url": "https://www.theguardian.com/books/2026/dec/25/how-to-begin-by-edmund-de-waal-review-what-does-it-take-to-become-an-artist",
+   "blurb": "Training to become a potter, Edmund de Waal was told: “The first 30,000 pots are the worst”",
+   "publication": "The Guardian",
+   "seen": "2026-12-29T18:47:18+00:00",
+   "fetched": true,
+   "description": "The ceramicist once again mines his extraordinary family history to uncover the story of a frustrated poet",
+   "paragraphs": [
+    "When Edmund de Waal was training to be a potter in the early 1980s, his teacher Geoffrey Whiting told him that “the first thirty thousand pots are the worst”. How to Begin is a book about two apprenticeships, De Waal’s in British studio pottery and his grandmother Elisabeth’s in lyric poetry. Only one – his – was ever completed, but that is not the point. Beginning, it turns out, is often a matter of beginning again. And again.",
+    "De Waal returns here to the Ephrussi banking dynasty of his bestselling family memoir, The Hare With Amber Eyes. Elisabeth grew up in the Palais Ephrussi on Vienna’s Ringstrasse, which was ransacked by the Nazis after the Anschluss in 1938. As a young woman in the early 1920s she had been uncommonly promising: one of the first women to take a law doctorate at the University of Vienna, and an aspiring poet.",
+    "The book braids De Waal’s own formation with his grandmother’s informal apprenticeship to Rainer Maria Rilke, then living in Switzerland. From 1921 until Rilke’s death in 1926, the two exchanged letters about how a poet should live while waiting to write.",
+    "De Waal’s account of his early fights with slippery, treacherous clay is wonderfully done. He makes fumbled attempts at a full-bellied teapot with a pert spout (it is all a matter of thumbs). Inevitably the spout twists, and the pot is broken into the slurry bin to be recycled for the next attempt. He was reaching for more than a well made pot: “I wanted, desperately, some kind of rural authenticity. I wanted to assimilate.”",
+    "Elisabeth’s letters to Rilke thrum with the same ambition and equal doubt. She is good at law, but it is poetry that makes her heart sing. She worries that academic work – all rigour and parsing – will get in the way. What does Rilke think she should do?",
+    "His answer is surprisingly non-doctrinaire. Great poets have often had day jobs: Mallarmé taught English for most of his working life. What matters is that a vocation develops slowly and “in secret”. Above all, he warns Elisabeth that she should mistrust any push into the limelight before she is ready.",
+    "In November 1924 a long-planned meeting in Paris collapses in a muddle of crossed messages and frantic telegrams. Elisabeth cannot try again: she has no money for another ticket, a reminder that the Ephrussis, for all their wealth and liberal politics, kept unmarried daughters on a tight rein.",
+    "These letters take up a third of the book, and they are not quite worth the space. The prose of both correspondents is so mannered that it soon collapses under its own gush. Elisabeth speaks of “the most unforgettable joy” on receiving a letter, while Rilke describes his eyes “full of tears” on reading a poem by Valéry, mostly because it reminds him of one of his own. And why did Rilke, nearly 50, lavish such effort on a girl half his age? Their go-between was Elisabeth’s uncle Pips Schey, a loyal friend and supporter of Rilke’s. Was Rilke mindful of keeping a patron sweet? Tellingly his other female correspondents, among them Princess Marie von Thurn und Taxis and Nanny Wunderly-Volkart, were equally well connected. Readers who come for De Waal will find him at his best in the workshop; in his grandmother’s letters, he too often steps aside."
+   ],
+   "v": 2,
+   "image": "https://i.guim.co.uk/img/media/c1b9861dfee8efed70d920bf0cf3267facc75875/0_1262_7476_5978/master/7476.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=25e8c8b3263e1c3371defb5f1f8bcc62",
+   "title": "How to Begin by Edmund de Waal review"
+  },
   {
    "url": "https://evankindley.substack.com/p/john-ashbery-quiz-kid",
    "blurb": "John Ashbery, child prodigy. He wrote his first poem at the age of eight, won the county spelling bee, and started his own newspaper — in Latin",
    "publication": "Evankindley",
    "seen": "2026-12-28T18:57:15+00:00",
-   "ftries": 2
+   "ftries": 3
   },
   {
    "url": "https://www.nytimes.com/2026/12/28/magazine/asian-american-immigrant-fiction-novels.html?unlocked_article_code=1.bVE.5F4h.XfKB5xEo_oMq&smid=url-share",
    "blurb": "The faint smell of cardamom. Clichés dot diaspora novels set in America, but the mockery they receive goes too far",
    "publication": "The New York Times",
    "seen": "2026-12-28T18:57:15+00:00",
-   "ftries": 2
+   "ftries": 3
   },
   {
    "url": "https://www.theatlantic.com/culture/2026/12/literary-fiction-ai-slop/689967/?gift=2DPnH7-w5PunRuGFjgT5WyoNLyt3EO-Upo6gDcbqLio&utm_source=copy-link&utm_medium=social&utm_campaign=share",
    "blurb": "Tyler Austin Harper: “I wish I could say that I’ve been surprised by artificial writing’s prevalence in literary publishing, but I am not”",
    "publication": "The Atlantic",
    "seen": "2026-12-28T18:57:15+00:00",
-   "ftries": 2
+   "ftries": 3
   },
   {
    "url": "https://www.newyorker.com/magazine/2027/01/04/what-the-word-of-the-year-says-about-us",

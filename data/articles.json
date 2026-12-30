@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30T07:51:51+00:00",
+ "updated": "2026-12-30T16:01:29+00:00",
  "articles": [
   {
    "url": "https://www.wsj.com/arts-culture/books/hawking-review-a-partial-history-of-a-physicist-426afae0?st=uTQg2F&reflink=desktopwebshare_permalink",
    "blurb": "College-aged Stephen Hawking fell asleep to a looped recording of his own voice endlessly repeating the phrase “you are a genius”",
    "publication": "The Wall Street Journal",
    "seen": "2026-12-29T18:47:18+00:00",
-   "ftries": 2
+   "ftries": 3
   },
   {
    "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/",
@@ -49,7 +49,24 @@
    "blurb": "The publishing trends that need to die in 2027? Tradwives, romantasy, “weird-girl lit,” and “it”-girl discourse",
    "publication": "Bookgossip",
    "seen": "2026-12-29T18:47:18+00:00",
-   "ftries": 2
+   "ftries": 3,
+   "fetched": true,
+   "description": "Results from our second annual industry survey about the year in books.",
+   "paragraphs": [
+    "This Issue: Fifty-five editors, critics, publicists, agents, and more industry insiders get candid about the year in publishing, and McNally Jackson shares its 100 best sellers of 2026.",
+    "It’s now something of a Book Gossip tradition to dedicate our final edition of the year to taking stock, yes, but to looking forward too. To that end, I asked 55 book-industry insiders — agents, publicists, book and magazine editors, book reporters, critics, and scouts — to share their unfiltered thoughts about the state of literature and publishing right now.",
+    "Yesteryear, by Caro Claire Burke, was nominated by over half of respondents. Josh Silver’s Fruit Fly received the second most nods.",
+    "“I won’t name names, but it’s always amusing to me when the ‘It’ book that everyone is apparently reading and loving has low-four-digit sales. Not that sales tell us anything about how good a book is, but beware the echo chamber.” —an editor at a trade publication",
+    "“Chad Harbach’s latest. Did anyone actually read it? Haven’t seen any reactions.” —Naomi Kanakia, writer of Woman of Letters",
+    "“While I had no personal or political investment in Joe Biden’s memoir and certainly wouldn’t have been a reader of it, those numbers are truly one-time-congressman-from-Delaware level.” —an agent",
+    "“Though of course it’s ‘an honor to be nominated,’ I just assumed it had to win one of the big ones. It’s a shame it didn’t. That book is a feat, a major accomplishment. I don’t remember the last time I felt so deeply, viscerally inside a book (maybe not since A Little Life!).” —a digital bookseller",
+    "“A moderate AO3 following, because it’s proof they’ve actually done some writing.” —Kate, a literary agent",
+    "“A top MFA can prove to acquiring editors that you have a literary community and can obtain blurbs. AO3 obviously can move the needle on actual book sales.” —Sasha Landauer, agent",
+    "“AO3 for sure as anything’s more useful than an MFA.” —Ben Schrank, publisher and COO, Astra House"
+   ],
+   "v": 2,
+   "image": "https://substackcdn.com/image/fetch/$s_!r7lk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95c27fe7-95c6-4f42-8bc1-d791b7363914_3000x2000.jpeg",
+   "title": "The Literary Trends We Need to End in 2027"
   },
   {
    "url": "https://nautil.us/a-radical-twist-on-gaia-fifty-years-later-1287779",

@@ -1,11 +1,12 @@
 {
- "updated": "2027-01-01T00:26:14+00:00",
+ "updated": "2027-01-01T08:09:58+00:00",
  "articles": [
   {
    "url": "https://www.chronicle.com/article/pangram-wont-save-us",
    "blurb": "Professors are putting their faith in AI detection to stop student cheating. But it’s not the solution they think it is",
    "publication": "The Chronicle of Higher Education",
-   "seen": "2027-01-01T00:26:14+00:00"
+   "seen": "2027-01-01T00:26:14+00:00",
+   "ftries": 1
   },
   {
    "url": "https://www.newyorker.com/magazine/2026/12/21/the-liberalism-of-fear-judith-n-shklar-book-review",
@@ -29,7 +30,8 @@
    "url": "https://sinykin.substack.com/p/is-literary-studies-dying",
    "blurb": "“Reading has never been as lucrative as the media it now competes with. That might be the best case for it”",
    "publication": "Sinykin",
-   "seen": "2027-01-01T00:26:14+00:00"
+   "seen": "2027-01-01T00:26:14+00:00",
+   "ftries": 1
   },
   {
    "url": "https://www.wsj.com/arts-culture/books/hawking-review-a-partial-history-of-a-physicist-426afae0?st=uTQg2F&reflink=desktopwebshare_permalink",

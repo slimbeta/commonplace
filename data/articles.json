@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-30T16:01:29+00:00",
+ "updated": "2027-01-01T00:26:14+00:00",
  "articles": [
+  {
+   "url": "https://www.chronicle.com/article/pangram-wont-save-us",
+   "blurb": "Professors are putting their faith in AI detection to stop student cheating. But it’s not the solution they think it is",
+   "publication": "The Chronicle of Higher Education",
+   "seen": "2027-01-01T00:26:14+00:00"
+  },
+  {
+   "url": "https://www.newyorker.com/magazine/2026/12/21/the-liberalism-of-fear-judith-n-shklar-book-review",
+   "blurb": "The state protects; the state persecutes. Judith Shklar’s liberalism is marked by startling contrarianism",
+   "publication": "The New Yorker",
+   "seen": "2027-01-01T00:26:14+00:00",
+   "fetched": true,
+   "description": "The political thinker Judith Shklar saw how much follows from one simple imperative: protect the weak from the cruelty of the powerful.",
+   "paragraphs": [
+    "A tension runs through the beleaguered political tradition we call liberalism. This tension is captured in a duality of the improbable colossus in New York Harbor that best represents it. What we call the Statue of Liberty officially bears the name conferred on it by its French maker, La Liberté Éclairant le Monde” (“Liberty Enlightening the World”). Yet its base bears a plaque with the now more famous words of the Jewish American writer Emma Lazarus: “Give me your tired, your poor, your huddled masses yearning to breathe free.” Though we like to think that the name and the plaque are different expressions of the same ideal, they present separate political projects. One is evangelical, progressive, even utopian—liberty will enlighten the world, country by country, with emancipated men and women boldly building a better future. The other, by contrast, is recuperative and protective: liberty exists to shelter the poor, the humiliated, and the persecuted from tyranny.",
+    "The idea that the liberalism of the lifeboat might be distinct from, and prior to, the liberalism of the lamp found its most eloquent exponent in the Harvard political theorist Judith Shklar. Although she died in 1992 and remains little known outside the academy, a burgeoning secondary literature marks her as among the most important twentieth-century liberal philosophers. To many, she offers a persuasive alternative both to the liberalism of historical triumph and to liberalisms that take their bearings from a picture of a just society. Her vision of liberal democracy says little about free markets, moral or scientific progress, or even, in a sense, “democracy” itself, which she sees more as a necessary adjunct than as a foundation. Now her most influential essay, “The Liberalism of Fear,” has been published by Harvard University Press as a handsome stand-alone volume, with a foreword by the Columbia political scientist Mark Lilla.",
+    "Shklar’s core thesis can be summed up by the title of one of Elvis Presley’s greatest hits: “Don’t Be Cruel.” When she says that we must “put cruelty first,” she means that avoiding cruelty should take precedence when doing so clashes with some other imperative. People who condemn cruelty might still think it justified for the sake of religious salvation or of national greatness. Putting it first puts paid to those excuses. For Shklar, cruelty is permissible only to prevent greater cruelty.",
+    "In her view, liberal institutions are valuable because they disperse power in ways that help keep the strong from bullying the weak. Enforceable rights and predictable legal procedures make people less dependent on somebody else’s benevolence. We may not be able to agree on what the “good” is, and attempts to impose a single version of it invariably lead to disaster. We easily agree on what the bad is, recognizing cruelty as its principal form and trying to alleviate it when we see it.",
+    "This stripped-down vision of liberalism is deeply marked by Shklar’s own journey. Born Judita Nisse into a well-off Jewish family in Riga, Latvia, in 1928, she was forced into one of those scarifying refugee sagas of the previous century. After first fleeing to Japan, the family arrived in America only to be detained, it seems, as possible Japanese saboteurs. Eventually released to go to Canada, Judith studied at McGill before heading to Harvard for a lifetime of study and teaching. (It was at McGill that she met her future husband, Gerald Shklar, who would join Harvard’s dental faculty, confronting human suffering of a different kind.) She fought her way to become the first woman to receive tenure in Harvard’s government department. “It is not particularly flattering to be constantly exhibited as the ‘first’ woman to have done this or that, just like a prize pig at a country fair,” she later remarked. But another “of the reasons why I am not a real feminist,” she said, was that “the idea of joining a movement and submitting to a collective belief system strikes me as a betrayal of intellectual values.”"
+   ],
+   "v": 2,
+   "image": "https://media.newyorker.com/photos/6b1c1ef629b75257b4b4faae/16:9/w_1280,c_limit/r50333.jpg",
+   "title": "The Real Point of Liberalism"
+  },
+  {
+   "url": "https://sinykin.substack.com/p/is-literary-studies-dying",
+   "blurb": "“Reading has never been as lucrative as the media it now competes with. That might be the best case for it”",
+   "publication": "Sinykin",
+   "seen": "2027-01-01T00:26:14+00:00"
+  },
   {
    "url": "https://www.wsj.com/arts-culture/books/hawking-review-a-partial-history-of-a-physicist-426afae0?st=uTQg2F&reflink=desktopwebshare_permalink",
    "blurb": "College-aged Stephen Hawking fell asleep to a looped recording of his own voice endlessly repeating the phrase “you are a genius”",
